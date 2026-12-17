@@ -1,8 +1,8 @@
 # Abebe Abiot | Digital Research & AI
 
-**Journalism • Artificial Intelligence • Digital Innovation**
+**Journalism • communication • Artificial Intelligence • Digital Innovation**
 
-I am a Journalism and Communication student based in Addis Ababa, Ethiopia, developing practical skills at the intersection of media, technology, and artificial intelligence. My focus is AI-assisted research, digital information verification, data analysis, and technology-driven solutions.
+I am a graduating Journalism and Communication specialist based in Addis Ababa, Ethiopia, developing practical skills at the intersection of media, technology, and artificial intelligence. My focus is AI-assisted research, digital information verification, data analysis, and technology-driven solutions.
 
 ### 🎯 Core Areas
 - **Artificial Intelligence & AI Applications**
