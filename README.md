@@ -1,29 +1,46 @@
-# Abebe Abiot | Digital Research & AI
+Abebe Abiot
 
-**Journalism • communication • Artificial Intelligence • Digital Innovation**
+Journalism & Communication | Digital Research | AI & Technology
 
-I am a graduating Journalism and Communication specialist based in Addis Ababa, Ethiopia, developing practical skills at the intersection of media, technology, and artificial intelligence. My focus is AI-assisted research, digital information verification, data analysis, and technology-driven solutions.
+I am a Journalism and Communication professional based in Addis Ababa, Ethiopia, interested in the intersection of journalism, digital technology, research, and artificial intelligence.
 
-### 🎯 Core Areas
-- **Artificial Intelligence & AI Applications**
-- **Digital Research & Information Verification**
-- **Data Analysis & Visualization**
-- **Web & Digital Technologies**
-- **Media Technology & Innovation**
+My work focuses on digital information verification, media innovation, research, and practical technology projects that address real-world information challenges.
 
-### 🛠️ Technical Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+Areas of Focus
 
-### 🚀 Projects & Experience
-Building practical projects that demonstrate research, problem-solving, digital skills, and technology applications.
+- Digital Journalism and Media Innovation
+- Information Verification and Misinformation Research
+- Artificial Intelligence and Digital Applications
+- Data Research and Visualization
+- Web Technologies and Digital Projects
 
-### 💼 Professional Goal
-To contribute to innovative organizations through research, digital technology, artificial intelligence, and effective information management. **Open to internships, entry-level roles, and professional collaboration.**
+Technical Skills
 
-### 📫 Contact
-- Email: [abebeabiot46@gmail.com](mailto:abebeabiot46@gmail.com)
+- Web: HTML, CSS, JavaScript
+- Research: Digital research and information verification
+- Tools: GitHub and digital research resources
+
+Featured Project
+
+Verify Ethiopia — Digital Journalism Investigation Workspace
+
+A practical project designed to support the investigation of news claims, examination of sources, discovery of related news coverage, and documentation of verification processes.
+
+- Explore the project: "Verify Ethiopia" (https://abebeabiot.github.io/ethiopian-news-verification/)
+- Source code: "GitHub Repository" (https://github.com/abebeabiot/ethiopian-news-verification)
+
+Professional Interests
+
+I am interested in opportunities involving digital journalism, media research, information management, technology, and AI-assisted research.
+
+I welcome professional collaboration, internships, and entry-level opportunities where I can contribute, learn, and develop practical solutions.
+
+Connect With Me
+
+- LinkedIn: "Abebe Abiot" (https://www.linkedin.com/in/abebe-abiot-319479335/)
+- Email: abebeabiot46@gmail.com
+- GitHub: "@abebeabiot" (https://github.com/abebeabiot)
+
+---
+
+Exploring the intersection of journalism, research, and technology.
